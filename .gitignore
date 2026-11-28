@@ -1,0 +1,18 @@
+# Logs and debug output
+*.log
+onlinecourse/**/*.txt
+
+# Uploaded student photos (keep only the default image)
+onlinecourse/studentphoto/*
+!onlinecourse/studentphoto/noimage.png
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
